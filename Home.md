@@ -18,6 +18,8 @@ fixlogbrowser is a notepad++ plugin, it means you must install notepad++ to use 
 Today notepad++ can seem a bit outdated (created in 2003), however each developer have notepad++ installed on his computer, because it's widely used by developer and fast to start.
 
 ### Wait ! notepad++ belongs to windows world and I'm a unix guy...
-
 You can run notepad++ on an unix system by using wine for instance. Also you can develop/build/use fixlogbrowser by using wine.
 At first I developed fixlogbrowser on Ubuntu.
+
+## I want to try that plugin right now !
+Although it goes against standard development recommandations, you can find the latest version of that fixlogbrowser plugin in the git repository.
