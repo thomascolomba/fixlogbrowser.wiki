@@ -1,0 +1,23 @@
+# Welcome to the fixlogbrowser wiki!
+
+## Introduction
+
+fixlogbrowser is a tool intended to help investigation on FIX log files.
+It's meant to be used by any person which want to investigate on a FIX log (a developer, a product manager...)
+
+Let's see what are FIX, logs and browser notions.
+- FIX is a communication protocol used by financial companies to electronically exchange securities.
+- logs are usually one or more files which contain messages two compagnies exchanged.
+- to browse means here "reading relevant fix messages the easiest way into a fix log".
+
+fixlogbrowser is a notepad++ plugin, it means you must install notepad++ to use it.
+
+
+## Why a notepad++ plugin ?
+
+Today notepad++ can seem a bit outdated (created in 2003), however each developer have notepad++ installed on his computer, because it's widely used by developer and fast to start.
+
+### Wait ! notepad++ belongs to windows world and I'm a unix guy...
+
+You can run notepad++ on an unix system by using wine for instance. Also you can develop/build/use fixlogbrowser by using wine.
+At first I developed fixlogbrowser on Ubuntu.
