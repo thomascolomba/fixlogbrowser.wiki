@@ -13,12 +13,12 @@ Let's see what are FIX, logs and browser notions.
 fixlogbrowser is a notepad++ plugin, it means you must install notepad++ to use it.
 
 
-## Why a notepad++ plugin ?
+Question : Why a notepad++ plugin ?
 
-Today notepad++ can seem a bit outdated (created in 2003), however each developer have notepad++ installed on his computer, because it's widely used by developer and fast to start.
+Answer : Today notepad++ can seem a bit outdated (created in 2003), however each developer have notepad++ installed on his computer, because it's widely used by developer and fast to start.
 
-### Wait ! notepad++ belongs to windows world and I'm a unix guy...
-You can run notepad++ on an unix system by using wine for instance. Also you can develop/build/use fixlogbrowser by using wine.
+Question : Wait ! notepad++ belongs to windows world and I'm a unix guy...
+Answer : You can run notepad++ on an unix system by using wine for instance. Also you can develop/build/use fixlogbrowser by using wine.
 At first I developed fixlogbrowser on Ubuntu.
 
 ## I want to try that plugin right now !
