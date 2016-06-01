@@ -22,4 +22,5 @@ You can run notepad++ on an unix system by using wine for instance. Also you can
 At first I developed fixlogbrowser on Ubuntu.
 
 ## I want to try that plugin right now !
-Although it goes against standard development recommandations, you can find the latest version of that fixlogbrowser plugin in the git repository.
+Although it goes against standard development recommandations, you can find the latest version of that fixlogbrowser plugin in the git repository. The name is "fixlogbrowser.dll".
+To use it just copy it into plugins/ directory where you installed notepad++ and restart notepad++.
