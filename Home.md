@@ -26,9 +26,9 @@ Answer : Although it goes against standard development recommandations, you can 
 
 To use it : 
 
-1)copy it into plugins/ directory where you installed notepad++ and restart notepad++.
+1) copy it into plugins/ directory where you installed notepad++ and restart notepad++.
 
-2)open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
+2) open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
 
 ***
 
