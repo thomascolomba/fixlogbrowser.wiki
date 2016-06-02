@@ -30,6 +30,6 @@ To use it :
 
 2)open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
 
-
+***
 
 That's all dear readers.
