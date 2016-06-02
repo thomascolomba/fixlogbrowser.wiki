@@ -24,8 +24,8 @@ At first I developed fixlogbrowser on Ubuntu.
 ## I want to try that plugin right now !
 Answer : Although it goes against standard development recommandations, you can find the latest version of that fixlogbrowser plugin in the git repository. The name is "fixlogbrowser.dll".
 To use it : 
-1) copy it into plugins/ directory where you installed notepad++ and restart notepad++.
-2) open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
+1.  copy it into plugins/ directory where you installed notepad++ and restart notepad++.
+2.  open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
 
 
 
