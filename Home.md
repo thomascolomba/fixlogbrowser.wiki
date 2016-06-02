@@ -28,7 +28,7 @@ To use it :
 
 1) copy it into plugins/ directory where you installed notepad++ and restart notepad++.
 
-2) copy the content of 
+2) copy into a new tab the content of https://github.com/thomascolomba/fixlogbrowser/wiki/FIX-log-file-example
 
 3) open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
 
