@@ -28,7 +28,9 @@ To use it :
 
 1) copy it into plugins/ directory where you installed notepad++ and restart notepad++.
 
-2) open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
+2) copy the content of 
+
+3) open menu "Plugins" > "fixlogbrowser" > choose the feature you want to use
 
 ***
 
