@@ -32,4 +32,4 @@ To use it :
 
 ***
 
-That's all dear readers.
+That's all for now dear readers.
